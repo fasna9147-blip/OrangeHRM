@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Practice Suite">
+    <test name="OrangeHRM Login Tests">
+        <classes>
+            <class name="testOrange.LoginTest"/>
+        </classes>
+    </test>
+    <test name="Broken Link Tests">
+        <classes>
+            <class name="brokenTest.test"/>
+        </classes>
+    </test>
+</suite>

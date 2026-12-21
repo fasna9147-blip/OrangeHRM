@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-19T05:02:17 GMT-08:00" name="Automation Practice Suite" finished-at="2026-12-19T05:05:09 GMT-08:00" duration-ms="172429">
+    <groups>
+    </groups>
+    <test started-at="2026-12-19T05:02:17 GMT-08:00" name="OrangeHRM Login Tests" finished-at="2026-12-19T05:03:02 GMT-08:00" duration-ms="45017">
+      <class name="testOrange.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:17 GMT-08:00" name="setup" finished-at="2026-12-19T05:02:26 GMT-08:00" duration-ms="8926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:1, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:26 GMT-08:00" name="validLoginTest" finished-at="2026-12-19T05:02:29 GMT-08:00" duration-ms="3119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:29 GMT-08:00" name="tearDown" finished-at="2026-12-19T05:02:29 GMT-08:00" duration-ms="418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLoginTest status=SUCCESS method=LoginTest.validLoginTest()[pri:1, instance:testOrange.LoginTest@1f0f1111] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:29 GMT-08:00" name="setup" finished-at="2026-12-19T05:02:35 GMT-08:00" duration-ms="6043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validUsernameInvalidPasswordTest()[pri:2, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:35 GMT-08:00" name="validUsernameInvalidPasswordTest" finished-at="2026-12-19T05:02:40 GMT-08:00" duration-ms="4315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validUsernameInvalidPasswordTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:40 GMT-08:00" name="tearDown" finished-at="2026-12-19T05:02:40 GMT-08:00" duration-ms="357" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validUsernameInvalidPasswordTest status=SUCCESS method=LoginTest.validUsernameInvalidPasswordTest()[pri:2, instance:testOrange.LoginTest@1f0f1111] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:40 GMT-08:00" name="setup" finished-at="2026-12-19T05:02:45 GMT-08:00" duration-ms="5264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidUsernameValidPasswordTest()[pri:3, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:45 GMT-08:00" name="invalidUsernameValidPasswordTest" finished-at="2026-12-19T05:02:48 GMT-08:00" duration-ms="2276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUsernameValidPasswordTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:48 GMT-08:00" name="tearDown" finished-at="2026-12-19T05:02:48 GMT-08:00" duration-ms="237" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidUsernameValidPasswordTest status=SUCCESS method=LoginTest.invalidUsernameValidPasswordTest()[pri:3, instance:testOrange.LoginTest@1f0f1111] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:48 GMT-08:00" name="setup" finished-at="2026-12-19T05:02:53 GMT-08:00" duration-ms="5376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidUsernameInvalidPasswordTest()[pri:4, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:53 GMT-08:00" name="invalidUsernameInvalidPasswordTest" finished-at="2026-12-19T05:02:55 GMT-08:00" duration-ms="2000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUsernameInvalidPasswordTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:55 GMT-08:00" name="tearDown" finished-at="2026-12-19T05:02:55 GMT-08:00" duration-ms="242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidUsernameInvalidPasswordTest status=SUCCESS method=LoginTest.invalidUsernameInvalidPasswordTest()[pri:4, instance:testOrange.LoginTest@1f0f1111] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:55 GMT-08:00" name="setup" finished-at="2026-12-19T05:03:00 GMT-08:00" duration-ms="5070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emptyCredentialsTest()[pri:5, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:03:00 GMT-08:00" name="emptyCredentialsTest" finished-at="2026-12-19T05:03:01 GMT-08:00" duration-ms="983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyCredentialsTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:03:01 GMT-08:00" name="tearDown" finished-at="2026-12-19T05:03:02 GMT-08:00" duration-ms="296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyCredentialsTest status=SUCCESS method=LoginTest.emptyCredentialsTest()[pri:5, instance:testOrange.LoginTest@1f0f1111] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testOrange.LoginTest -->
+    </test> <!-- OrangeHRM Login Tests -->
+    <test started-at="2026-12-19T05:03:02 GMT-08:00" name="Broken Link Tests" finished-at="2026-12-19T05:05:09 GMT-08:00" duration-ms="127353">
+      <class name="testOrange.LoginTest">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:02:17 GMT-08:00" name="startReport" finished-at="2026-12-19T05:02:17 GMT-08:00" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="finishReport()[pri:0, instance:testOrange.LoginTest@1f0f1111]" started-at="2026-12-19T05:05:09 GMT-08:00" name="finishReport" finished-at="2026-12-19T05:05:10 GMT-08:00" duration-ms="492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishReport -->
+      </class> <!-- testOrange.LoginTest -->
+      <class name="brokenTest.test">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:02:17 GMT-08:00" name="startReport" finished-at="2026-12-19T05:02:17 GMT-08:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:03:02 GMT-08:00" name="setup" finished-at="2026-12-19T05:03:07 GMT-08:00" duration-ms="5325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAllLinksOnHomepage()[pri:1, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:03:07 GMT-08:00" name="verifyAllLinksOnHomepage" finished-at="2026-12-19T05:03:28 GMT-08:00" duration-ms="21347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllLinksOnHomepage -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:03:28 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:03:29 GMT-08:00" duration-ms="416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAllLinksOnHomepage status=SUCCESS method=test.verifyAllLinksOnHomepage()[pri:1, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:03:29 GMT-08:00" name="setup" finished-at="2026-12-19T05:03:34 GMT-08:00" duration-ms="5080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="clickNavigationMenuLinks()[pri:2, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:03:34 GMT-08:00" name="clickNavigationMenuLinks" finished-at="2026-12-19T05:04:05 GMT-08:00" duration-ms="30752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickNavigationMenuLinks -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:05 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:04:05 GMT-08:00" duration-ms="336" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickNavigationMenuLinks status=SUCCESS method=test.clickNavigationMenuLinks()[pri:2, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:05 GMT-08:00" name="setup" finished-at="2026-12-19T05:04:12 GMT-08:00" duration-ms="6677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyExternalRedirectLinks()[pri:3, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:12 GMT-08:00" name="verifyExternalRedirectLinks" finished-at="2026-12-19T05:04:16 GMT-08:00" duration-ms="3913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExternalRedirectLinks -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:16 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:04:16 GMT-08:00" duration-ms="324" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyExternalRedirectLinks status=SUCCESS method=test.verifyExternalRedirectLinks()[pri:3, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:16 GMT-08:00" name="setup" finished-at="2026-12-19T05:04:25 GMT-08:00" duration-ms="8840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="clickDeletedPageLink()[pri:4, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:25 GMT-08:00" name="clickDeletedPageLink" finished-at="2026-12-19T05:04:27 GMT-08:00" duration-ms="2186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickDeletedPageLink -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:27 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:04:27 GMT-08:00" duration-ms="321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickDeletedPageLink status=SUCCESS method=test.clickDeletedPageLink()[pri:4, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:27 GMT-08:00" name="setup" finished-at="2026-12-19T05:04:38 GMT-08:00" duration-ms="10859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyHttp404Links()[pri:5, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:38 GMT-08:00" name="verifyHttp404Links" finished-at="2026-12-19T05:04:58 GMT-08:00" duration-ms="19867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHttp404Links -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:58 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:04:58 GMT-08:00" duration-ms="371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHttp404Links status=SUCCESS method=test.verifyHttp404Links()[pri:5, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:04:58 GMT-08:00" name="setup" finished-at="2026-12-19T05:05:05 GMT-08:00" duration-ms="6420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLinkInNewTab()[pri:6, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:05:05 GMT-08:00" name="verifyLinkInNewTab" finished-at="2026-12-19T05:05:09 GMT-08:00" duration-ms="3988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLinkInNewTab -->
+        <test-method is-config="true" signature="CloseBrowser(org.testng.ITestResult)[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:05:09 GMT-08:00" name="CloseBrowser" finished-at="2026-12-19T05:05:09 GMT-08:00" duration-ms="309" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLinkInNewTab status=SUCCESS method=test.verifyLinkInNewTab()[pri:6, instance:brokenTest.test@2e4b8173] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+        <test-method is-config="true" signature="finishReport()[pri:0, instance:brokenTest.test@2e4b8173]" started-at="2026-12-19T05:05:10 GMT-08:00" name="finishReport" finished-at="2026-12-19T05:05:10 GMT-08:00" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishReport -->
+      </class> <!-- brokenTest.test -->
+    </test> <!-- Broken Link Tests -->
+  </suite> <!-- Automation Practice Suite -->
+</testng-results>
